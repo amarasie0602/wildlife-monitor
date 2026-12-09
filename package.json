@@ -1,0 +1,18 @@
+{
+  "name": "wildlife-monitor",
+  "version": "1.0.0",
+  "description": "Wildlife authority dashboard for FPGA animal collars (Nexys A7) - rare species protection",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "reset-db": "node server/index.js --reset"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "leaflet": "^1.9.4",
+    "sql.js": "^1.12.0"
+  }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yala Wildlife Command - Collar Monitoring</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐘</text></svg>">
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="/css/app.css">
+</head>
+<body>
+  <!-- login -->
+  <section id="login" class="login hidden">
+    <form id="loginForm" class="login-card">
+      <div class="brand big"><span class="logo">🐘</span><div><b>Yala Wildlife Command</b><small>Rare species collar monitoring</small></div></div>
+      <label>Username<input name="username" autocomplete="username" required value="admin"></label>
+      <label>Password<input name="password" type="password" autocomplete="current-password" required value="admin123"></label>
+      <button class="btn primary" type="submit">Sign in</button>
+      <p id="loginErr" class="err"></p>
+      <p class="hint">Demo accounts: <code>admin / admin123</code> (warden) · <code>ranger1 / ranger123</code> (ranger)</p>
+    </form>
+  </section>
+
+  <!-- app -->
+  <div id="app" class="hidden">
+    <header class="top">
+      <div class="brand"><span class="logo">🐘</span><div><b>Yala Wildlife Command</b><small id="parkName">Department of Wildlife Conservation</small></div></div>
+      <nav>
+        <a href="#/" data-nav="overview">Overview</a>
+        <a href="#/alerts" data-nav="alerts">Alerts <span id="navAlertCount" class="pill red hidden">0</span></a>
+        <a href="#/devices" data-nav="devices">Collars</a>
+      </nav>
+      <div class="top-right">
+        <span id="live" class="live off" title="Live connection to the server">● LIVE</span>
+        <span id="clock" class="muted"></span>
+        <span id="who" class="who"></span>
+        <button id="logout" class="btn ghost small">Log out</button>
+      </div>
+    </header>
+    <main id="view"></main>
+  </div>
+
+  <div id="toasts"></div>
+  <div id="modal" class="modal hidden"><div class="modal-card" id="modalCard"></div></div>
+
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

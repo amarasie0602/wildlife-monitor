@@ -1,0 +1,9 @@
+node_modules/
+data/
+fpga/vivado_build/
+fpga/sim/build/
+fpga/build/
+*.jou
+*.log
+.Xil/
+esp32/test/t
